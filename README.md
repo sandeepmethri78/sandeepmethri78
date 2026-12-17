@@ -93,4 +93,4 @@
 ---
 
 
-<p align="center"><i>Open to Software Engineer, Integration Engineer and Python Developer roles. Reach me at sandeepmethri2000@gmail.com</i></p>
+<p align="center"><i>Open to Software Engineer, Integration Engineer and Python Developer roles. Reach me at sandeepmethri78@gmail.com</i></p>
