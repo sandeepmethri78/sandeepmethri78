@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:sandeepmethri78@gmail.com"><img src="https://img.shields.io/badge/Email-sandeepmethri2000%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:sandeepmethri78@gmail.com"><img src="https://img.shields.io/badge/Email-sandeepmethri78%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/sandeepmethri"><img src="https://img.shields.io/badge/LinkedIn-sandeepmethri-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Location-Manchester%2C%20NH-1F2937?style=flat-square&logo=googlemaps&logoColor=white" alt="Manchester, NH">
 </p>
