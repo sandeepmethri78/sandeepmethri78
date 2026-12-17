@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:sandeepmethri2000@gmail.com"><img src="https://img.shields.io/badge/Email-sandeepmethri2000%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:sandeepmethri78@gmail.com"><img src="https://img.shields.io/badge/Email-sandeepmethri2000%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/sandeepmethri"><img src="https://img.shields.io/badge/LinkedIn-sandeepmethri-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <img src="https://img.shields.io/badge/Location-Manchester%2C%20NH-1F2937?style=flat-square&logo=googlemaps&logoColor=white" alt="Manchester, NH">
 </p>
@@ -92,9 +92,5 @@
 
 ---
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&hide_border=true&title_color=E8590C&icon_color=E8590C&text_color=24292F&bg_color=FFFFFF" alt="GitHub stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&hide_border=true&title_color=E8590C&text_color=24292F&bg_color=FFFFFF" alt="Top languages" height="160">
-</p>
 
 <p align="center"><i>Open to Software Engineer, Integration Engineer and Python Developer roles. Reach me at sandeepmethri2000@gmail.com</i></p>
