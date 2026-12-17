@@ -39,7 +39,7 @@
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Palantir Foundry](https://img.shields.io/badge/Palantir%20Foundry-101113?style=flat-square&logo=palantir&logoColor=white)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=flat-square&logo=servicenow&logoColor=black)
+![MOPWER financing](https://img.shields.io/badge/ServiceNow-62D84E?style=flat-square&logo=servicenow&logoColor=black)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-0A66C2?style=flat-square)
 ![Webhooks](https://img.shields.io/badge/Webhooks-6E40C9?style=flat-square)
 
@@ -70,8 +70,8 @@
 
 | Work | What it does | Stack |
 |---|---|---|
-| **Enterprise integration workflows** *(ServiceNow)* | Python and n8n workflows that connect ServiceNow and other enterprise apps to external systems via REST APIs, cutting manual effort by ~50%; 10+ workflows documented for handoff | Python, n8n, REST APIs, webhooks |
-| **Palantir Foundry data pipelines** *(ServiceNow)* | Foundry applications for data synchronization and workflow processing | Palantir Foundry, Code Repositories, Pipeline Builder |
+| **Enterprise integration workflows** *(MPOWER financing)* | Python and n8n workflows that connect ServiceNow and other enterprise apps to external systems via REST APIs, cutting manual effort by ~50%; 10+ workflows documented for handoff | Python, n8n, REST APIs, webhooks |
+| **Palantir Foundry data pipelines** *(MPOWER financing)* | Foundry applications for data synchronization and workflow processing | Palantir Foundry, Code Repositories, Pipeline Builder |
 | **Regression test automation** *(Accenture)* | Automated regression suites and reusable test utilities that gate releases and replace manual checks | Python, Selenium, pytest, Jira |
 | **Gym Buddy** | Responsive React front end built from Figma designs, with reusable components, navigation and core user flows | React, JavaScript, HTML, CSS, Figma |
 | **Hospital Insurance Application** | Salesforce data model and UI for hospital records, insurance policies and claims, with automated insurance calculations | Salesforce custom objects, workflows, formulas |
