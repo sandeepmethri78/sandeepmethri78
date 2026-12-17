@@ -19,7 +19,7 @@
 ## About me
 
 - ⚙️ **Software Engineer** with 3+ years building Python integrations, automation and test tooling for enterprise applications
-- 🔗 Currently at **ServiceNow**, connecting ServiceNow and other enterprise apps to external systems with Python, n8n and REST APIs, cutting manual effort by **~50%**
+- 🔗 Currently at **MPOWER financing**, connecting ServiceNow and other enterprise apps to external systems with Python, n8n and REST APIs, cutting manual effort by **~50%**
 - 🧱 Build **Palantir Foundry** applications with Code Repositories and Pipeline Builder for data sync and workflow processing
 - 🪝 Design **webhook-driven integrations** and reusable Python modules that remove duplicated integration code
 - ✅ QA roots: 2.5 years of **Selenium and pytest** test automation at Accenture, so I test integrations before they ship
@@ -82,13 +82,13 @@
 
 ## Experience
 
-- **Software Engineer, ServiceNow** (Sep 2025 to present): Python and n8n integrations, Palantir Foundry, webhook-driven APIs
+- **Software Engineer, MPOWER Financing** (Sep 2025 to present): Python and n8n integrations, Palantir Foundry, webhook-driven APIs
 - **Software Engineer, Accenture Solutions** (Jun 2021 to Dec 2023): Selenium and pytest regression automation, Agile defect triage
 
 ## Education
 
-- **M.S., Information Technology**, Southern New Hampshire University, Manchester, NH (Aug 2025)
-- **B.E., Electrical and Electronics Engineering**, CMR College of Engineering and Technology, India (Jul 2021)
+- **M.S., Information Technology**, Southern New Hampshire University, Manchester, NH (Jan 2024 to Aug 2025)
+- **B.E., Electrical and Electronics Engineering**, CMR College of Engineering and Technology, India (Aug 2017 to Jun 2021)
 
 ---
 
