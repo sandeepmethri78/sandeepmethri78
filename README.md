@@ -19,7 +19,7 @@
 ## About me
 
 - ⚙️ **Software Engineer** with 3+ years building Python integrations, automation and test tooling for enterprise applications
-- 🔗 Currently at **MPOWER financing**, connecting ServiceNow and other enterprise apps to external systems with Python, n8n and REST APIs, cutting manual effort by **~50%**
+- 🔗 Currently at **EMPOWER financing**, connecting ServiceNow and other enterprise apps to external systems with Python, n8n and REST APIs, cutting manual effort by **~50%**
 - 🧱 Build **Palantir Foundry** applications with Code Repositories and Pipeline Builder for data sync and workflow processing
 - 🪝 Design **webhook-driven integrations** and reusable Python modules that remove duplicated integration code
 - ✅ QA roots: 2.5 years of **Selenium and pytest** test automation at Accenture, so I test integrations before they ship
@@ -70,8 +70,8 @@
 
 | Work | What it does | Stack |
 |---|---|---|
-| **Enterprise integration workflows** *(MPOWER financing)* | Python and n8n workflows that connect ServiceNow and other enterprise apps to external systems via REST APIs, cutting manual effort by ~50%; 10+ workflows documented for handoff | Python, n8n, REST APIs, webhooks |
-| **Palantir Foundry data pipelines** *(MPOWER financing)* | Foundry applications for data synchronization and workflow processing | Palantir Foundry, Code Repositories, Pipeline Builder |
+| **Enterprise integration workflows** *(EMPOWER financing)* | Python and n8n workflows that connect ServiceNow and other enterprise apps to external systems via REST APIs, cutting manual effort by ~50%; 10+ workflows documented for handoff | Python, n8n, REST APIs, webhooks |
+| **Palantir Foundry data pipelines** *(EMPOWER financing)* | Foundry applications for data synchronization and workflow processing | Palantir Foundry, Code Repositories, Pipeline Builder |
 | **Regression test automation** *(Accenture)* | Automated regression suites and reusable test utilities that gate releases and replace manual checks | Python, Selenium, pytest, Jira |
 | **Gym Buddy** | Responsive React front end built from Figma designs, with reusable components, navigation and core user flows | React, JavaScript, HTML, CSS, Figma |
 | **Hospital Insurance Application** | Salesforce data model and UI for hospital records, insurance policies and claims, with automated insurance calculations | Salesforce custom objects, workflows, formulas |
@@ -82,7 +82,7 @@
 
 ## Experience
 
-- **Software Engineer, MPOWER Financing** (Sep 2025 to present): Python and n8n integrations, Palantir Foundry, webhook-driven APIs
+- **Software Engineer, EMPOWER Financing** (Sep 2025 to present): Python and n8n integrations, Palantir Foundry, webhook-driven APIs
 - **Software Engineer, Accenture Solutions** (Jun 2021 to Dec 2023): Selenium and pytest regression automation, Agile defect triage
 
 ## Education
