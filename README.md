@@ -39,7 +39,7 @@
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Palantir Foundry](https://img.shields.io/badge/Palantir%20Foundry-101113?style=flat-square&logo=palantir&logoColor=white)
-![MOPWER financing](https://img.shields.io/badge/ServiceNow-62D84E?style=flat-square&logo=servicenow&logoColor=black)
+![EMPOWER financing](https://img.shields.io/badge/ServiceNow-62D84E?style=flat-square&logo=servicenow&logoColor=black)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-0A66C2?style=flat-square)
 ![Webhooks](https://img.shields.io/badge/Webhooks-6E40C9?style=flat-square)
 
